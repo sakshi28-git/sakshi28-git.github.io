@@ -1,0 +1,977 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <!-- Primary SEO Metadata -->
+  <title>Sakshi Chaudhari | Computer Engineering Student &amp; Aspiring AI/ML Engineer</title>
+  <meta name="description" content="Personal developer portfolio of Sakshi Chaudhari — B.Tech Computer Engineering student at M.E.S. Wadia College of Engineering, Pune. Aspiring AI/ML Engineer, Python Developer, and Web Developer." />
+  <meta name="keywords" content="Sakshi Chaudhari, Portfolio, Computer Engineering, AI/ML Engineer, Python Developer, Web Developer, Pune, Wadia College of Engineering" />
+  <meta name="author" content="Sakshi Chaudhari" />
+  <meta name="theme-color" content="#050814" />
+
+  <!-- Open Graph / Social Sharing Metadata -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Sakshi Chaudhari | Developer Portfolio" />
+  <meta property="og:description" content="Computer Engineering Student | Aspiring AI/ML Engineer | Python Developer based in Pune, India." />
+
+  <!-- Favicon (Inline SVG Data URI to avoid missing file requests) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%238b5cf6'/%3E%3Cstop offset='100%25' stop-color='%2338bdf8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%230b1024'/%3E%3Crect x='2' y='2' width='60' height='60' rx='14' fill='none' stroke='url(%23g)' stroke-width='3'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' dominant-baseline='middle' font-family='sans-serif' font-weight='700' font-size='26' fill='url(%23g)'%3ESC%3C/text%3E%3C/svg%3E" />
+
+  <!-- Google Fonts (with graceful system fallbacks in CSS) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Skip Link for Accessibility -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Ambient Background Layers -->
+  <div class="bg-ambient" aria-hidden="true">
+    <div class="bg-orb bg-orb--purple"></div>
+    <div class="bg-orb bg-orb--blue"></div>
+    <div class="bg-grid"></div>
+  </div>
+
+  <!-- =========================================================
+       A. NAVIGATION BAR
+       ========================================================= -->
+  <header class="site-header" id="site-header">
+    <nav class="navbar container" aria-label="Primary navigation">
+      <!-- Personal Logo / Name -->
+      <a href="#home" class="brand-logo" aria-label="Sakshi Chaudhari - Back to Home">
+        <span class="brand-mark" aria-hidden="true">SC</span>
+        <span class="brand-name">Sakshi<span class="gradient-text">.</span></span>
+      </a>
+
+      <!-- Desktop & Mobile Nav Menu -->
+      <div class="nav-menu" id="nav-menu">
+        <ul class="nav-list" role="list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+
+        <!-- Nav Resume Action -->
+        <a
+          href="#resume"
+          class="btn btn-sm btn-outline nav-resume-btn"
+          data-resume-action
+          aria-label="Download Resume"
+        >
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <polyline points="7 10 12 15 17 10" />
+            <line x1="12" y1="15" x2="12" y2="3" />
+          </svg>
+          <span>Download Resume</span>
+        </a>
+      </div>
+
+      <!-- Mobile Hamburger Toggle -->
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- =========================================================
+         B. HERO SECTION
+         ========================================================= -->
+    <section class="hero section" id="home" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <!-- Left Content -->
+        <div class="hero-content reveal">
+          <div class="hero-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Pune, Maharashtra, India</span>
+          </div>
+
+          <h1 id="hero-heading" class="hero-title">
+            Hi, I'm <span class="gradient-text">Sakshi Chaudhari</span>
+          </h1>
+
+          <div class="hero-typing-wrapper" aria-live="polite">
+            <span class="typing-prefix" aria-hidden="true">&gt;_</span>
+            <span class="typing-text" id="typing-text">Computer Engineering Student</span>
+            <span class="typing-cursor" aria-hidden="true"></span>
+          </div>
+
+          <p class="hero-description">
+            I build meaningful digital experiences using programming, web technologies and artificial intelligence.
+          </p>
+
+          <!-- Primary CTA Buttons -->
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>View My Projects</span>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span>Contact Me</span>
+            </a>
+          </div>
+
+          <!-- Social Links -->
+          <div class="hero-socials" aria-label="Social profiles">
+            <a
+              href="https://github.com/sakshi28-git"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-icon-link"
+              data-social="github"
+              aria-label="GitHub profile of Sakshi Chaudhari"
+              title="GitHub"
+            >
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+              </svg>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/sakshi-chaudhari-80a13636a/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-icon-link"
+              data-social="linkedin"
+              aria-label="LinkedIn profile of Sakshi Chaudhari"
+              title="LinkedIn"
+            >
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                <rect x="2" y="9" width="4" height="12" />
+                <circle cx="4" cy="4" r="2" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Visual / Profile Photograph -->
+        <div class="hero-visual reveal reveal-delay-1">
+          <div class="profile-frame">
+            <div class="profile-ring" aria-hidden="true"></div>
+            <div class="profile-card glass-card">
+              <div class="profile-photo-wrap">
+                <img
+                  src="assets/images/profile.jpg"
+                  alt="Sakshi Chaudhari profile photograph"
+                  class="profile-photo"
+                />
+              </div>
+            </div>
+
+            <!-- Floating Subtle Info Chips -->
+            <div class="floating-chip floating-chip--top glass-card" aria-hidden="true">
+              <svg class="icon icon-accent" viewBox="0 0 24 24">
+                <path d="M12 2L2 7l10 5 10-5-10-5z" />
+                <path d="M2 17l10 5 10-5" />
+                <path d="M2 12l10 5 10-5" />
+              </svg>
+              <span>AI / ML &amp; Python</span>
+            </div>
+
+            <div class="floating-chip floating-chip--bottom glass-card" aria-hidden="true">
+              <svg class="icon icon-blue" viewBox="0 0 24 24">
+                <polyline points="16 18 22 12 16 6" />
+                <polyline points="8 6 2 12 8 18" />
+              </svg>
+              <span>B.Tech Computer Eng.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Subtle Scroll Indicator -->
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to About section">
+        <span class="scroll-mouse" aria-hidden="true">
+          <span class="scroll-wheel"></span>
+        </span>
+        <span>Scroll</span>
+      </a>
+    </section>
+
+    <!-- =========================================================
+         C. ABOUT ME
+         ========================================================= -->
+    <section class="section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">01 / Introduction</span>
+          <h2 id="about-heading" class="section-title">About <span class="gradient-text">Me</span></h2>
+          <p class="section-subtitle">Getting to know my background, technical journey, and career aspirations.</p>
+        </div>
+
+        <div class="about-grid">
+          <!-- Left Column: Visual Profile & Academic Summary Card -->
+          <aside class="about-visual-card glass-card reveal" aria-label="Education and location summary">
+            <div class="about-avatar-box">
+              <!--
+                Optional: Replace with <img src="assets/images/profile.jpg" alt="Sakshi Chaudhari" class="about-photo" />
+              -->
+              <div class="about-monogram-circle" aria-hidden="true">
+                <span>SC</span>
+              </div>
+              <div>
+                <h3 class="about-card-name">Sakshi Chaudhari</h3>
+                <p class="about-card-role">B.Tech Computer Engineering</p>
+              </div>
+            </div>
+
+            <dl class="about-meta-list">
+              <div class="about-meta-item">
+                <dt>
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                    <path d="M6 12v5c3 3 9 3 12 0v-5" />
+                  </svg>
+                  Education
+                </dt>
+                <dd>B.Tech in Computer Engineering</dd>
+              </div>
+              <div class="about-meta-item">
+                <dt>
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M3 21h18" />
+                    <path d="M5 21V7l7-4 7 4v14" />
+                    <path d="M9 21v-4h6v4" />
+                  </svg>
+                  College
+                </dt>
+                <dd>M.E.S. Wadia College of Engineering, Pune</dd>
+              </div>
+              <div class="about-meta-item">
+                <dt>
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                  Location
+                </dt>
+                <dd>Pune, Maharashtra, India</dd>
+              </div>
+            </dl>
+          </aside>
+
+          <!-- Right Column: Narrative, Journey & Career Interests -->
+          <div class="about-content reveal reveal-delay-1">
+            <p class="about-lead">
+              I am a Computer Engineering student passionate about software development, artificial intelligence, machine learning and building useful applications. I enjoy learning new technologies and solving real-world problems through programming.
+            </p>
+            <p class="about-body">
+              Currently pursuing my <strong>B.Tech in Computer Engineering</strong> at <strong>M.E.S. Wadia College of Engineering, Pune</strong>, I focus on strengthening my core computer science fundamentals while building hands-on projects across web development, databases, object-oriented programming, and AI/ML exploration.
+            </p>
+            <p class="about-body">
+              My career goal is to contribute as a software developer or AI/ML engineer — creating reliable, user-focused applications that bridge solid engineering practices with intelligent automation.
+            </p>
+
+            <!-- Career Interests -->
+            <div class="interests-block">
+              <h3 class="interests-heading">Career Interests</h3>
+              <ul class="interest-tags" role="list">
+                <li class="interest-tag">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="12" cy="12" r="3" />
+                    <path d="M12 2v3m0 14v3M4.93 4.93l2.12 2.12m9.9 9.9l2.12 2.12M2 12h3m14 0h3M4.93 19.07l2.12-2.12m9.9-9.9l2.12-2.12" />
+                  </svg>
+                  Artificial Intelligence &amp; Machine Learning
+                </li>
+                <li class="interest-tag">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <polyline points="16 18 22 12 16 6" />
+                    <polyline points="8 6 2 12 8 18" />
+                  </svg>
+                  Python Development
+                </li>
+                <li class="interest-tag">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="2" y="3" width="20" height="14" rx="2" ry="2" />
+                    <line x1="8" y1="21" x2="16" y2="21" />
+                    <line x1="12" y1="17" x2="12" y2="21" />
+                  </svg>
+                  Full Stack Web Development
+                </li>
+                <li class="interest-tag">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 20h9" />
+                    <path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z" />
+                  </svg>
+                  Software Engineering
+                </li>
+                <li class="interest-tag">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <line x1="18" y1="20" x2="18" y2="10" />
+                    <line x1="12" y1="20" x2="12" y2="4" />
+                    <line x1="6" y1="20" x2="6" y2="14" />
+                  </svg>
+                  Data Science
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         D. TECHNICAL SKILLS
+         ========================================================= -->
+    <section class="section" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">02 / Technical Toolkit</span>
+          <h2 id="skills-heading" class="section-title">Technical <span class="gradient-text">Skills</span></h2>
+          <p class="section-subtitle">Languages, frameworks, databases, and tools I work with and continue to grow in.</p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Category 1: Programming -->
+          <article class="skill-card glass-card reveal">
+            <div class="skill-card-header">
+              <div class="skill-icon-wrap skill-icon-wrap--purple" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24">
+                  <polyline points="16 18 22 12 16 6" />
+                  <polyline points="8 6 2 12 8 18" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="skill-category-title">Programming</h3>
+                <p class="skill-category-note">Core languages &amp; OOP</p>
+              </div>
+            </div>
+            <ul class="skill-badges" role="list">
+              <li class="skill-badge"><span class="skill-dot" aria-hidden="true"></span>C</li>
+              <li class="skill-badge"><span class="skill-dot" aria-hidden="true"></span>C++</li>
+              <li class="skill-badge"><span class="skill-dot" aria-hidden="true"></span>Python</li>
+              <li class="skill-badge"><span class="skill-dot" aria-hidden="true"></span>Java</li>
+            </ul>
+          </article>
+
+          <!-- Category 2: Web Development -->
+          <article class="skill-card glass-card reveal reveal-delay-1">
+            <div class="skill-card-header">
+              <div class="skill-icon-wrap skill-icon-wrap--blue" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24">
+                  <circle cx="12" cy="12" r="10" />
+                  <line x1="2" y1="12" x2="22" y2="12" />
+                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="skill-category-title">Web Development</h3>
+                <p class="skill-category-note">Frontend foundations</p>
+              </div>
+            </div>
+            <ul class="skill-badges" role="list">
+              <li class="skill-badge"><span class="skill-dot" aria-hidden="true"></span>HTML</li>
+              <li class="skill-badge"><span class="skill-dot" aria-hidden="true"></span>CSS</li>
+              <li class="skill-badge"><span class="skill-dot" aria-hidden="true"></span>JavaScript</li>
+            </ul>
+          </article>
+
+          <!-- Category 3: Database -->
+          <article class="skill-card glass-card reveal reveal-delay-2">
+            <div class="skill-card-header">
+              <div class="skill-icon-wrap skill-icon-wrap--indigo" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24">
+                  <ellipse cx="12" cy="5" rx="9" ry="3" />
+                  <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3" />
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="skill-category-title">Database</h3>
+                <p class="skill-category-note">Relational &amp; NoSQL</p>
+              </div>
+            </div>
+            <ul class="skill-badges" role="list">
+              <li class="skill-badge"><span class="skill-dot" aria-hidden="true"></span>MySQL</li>
+              <li class="skill-badge"><span class="skill-dot" aria-hidden="true"></span>MongoDB</li>
+            </ul>
+          </article>
+
+          <!-- Category 4: Other -->
+          <article class="skill-card glass-card reveal reveal-delay-3">
+            <div class="skill-card-header">
+              <div class="skill-icon-wrap skill-icon-wrap--cyan" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24">
+                  <path d="M12 2L2 7l10 5 10-5-10-5z" />
+                  <path d="M2 17l10 5 10-5" />
+                  <path d="M2 12l10 5 10-5" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="skill-category-title">Other</h3>
+                <p class="skill-category-note">AI, data &amp; analytics</p>
+              </div>
+            </div>
+            <ul class="skill-badges" role="list">
+              <li class="skill-badge"><span class="skill-dot" aria-hidden="true"></span>Machine Learning Basics</li>
+              <li class="skill-badge"><span class="skill-dot" aria-hidden="true"></span>Data Science</li>
+              <li class="skill-badge"><span class="skill-dot" aria-hidden="true"></span>Power BI</li>
+              <li class="skill-badge"><span class="skill-dot" aria-hidden="true"></span>AI Tools</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         E. FEATURED PROJECTS
+         ========================================================= -->
+    <section class="section" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">03 / Selected Work</span>
+          <h2 id="projects-heading" class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+          <p class="section-subtitle">
+            Full stack web applications showcasing AI-powered learning, personalization, authentication, and database integration.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: EduGuide -->
+          <article class="project-card glass-card reveal" data-project-id="eduguide">
+            <div class="project-media" data-gallery="eduguide">
+              <img
+                src="assets/images/eduguide-dashboard.png"
+                alt="EduGuide subject dashboard and AI Assistant interface"
+                class="project-screenshot is-active"
+                data-slide="0"
+                loading="lazy"
+              />
+              <img
+                src="assets/images/eduguide-home.png"
+                alt="EduGuide account sign up page"
+                class="project-screenshot"
+                data-slide="1"
+                loading="lazy"
+              />
+              <div class="screenshot-switcher" role="tablist" aria-label="EduGuide screenshots">
+                <button type="button" class="switcher-btn is-active" role="tab" aria-selected="true" data-slide-target="0">
+                  Dashboard
+                </button>
+                <button type="button" class="switcher-btn" role="tab" aria-selected="false" data-slide-target="1">
+                  Sign Up
+                </button>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-title-row">
+                <h3 class="project-title">EduGuide</h3>
+                <span class="project-index" aria-hidden="true">01</span>
+              </div>
+              <p class="project-description">
+                An AI-powered educational support web application that provides learning resources, video learning support, notes, quizzes and chatbot assistance.
+              </p>
+              <ul class="tech-list" aria-label="Technologies used in EduGuide" role="list">
+                <li class="tech-badge">HTML</li>
+                <li class="tech-badge">CSS</li>
+                <li class="tech-badge">JavaScript</li>
+                <li class="tech-badge">Node.js</li>
+                <li class="tech-badge">Express.js</li>
+                <li class="tech-badge">MongoDB</li>
+              </ul>
+              <div class="project-links">
+                <a href="#projects" class="btn btn-sm btn-secondary project-btn" data-project-link="eduguide.github">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                  </svg>
+                  <span>GitHub</span>
+                </a>
+                <a href="#projects" class="btn btn-sm btn-outline project-btn" data-project-link="eduguide.demo">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                    <polyline points="15 3 21 3 21 9" />
+                    <line x1="10" y1="14" x2="21" y2="3" />
+                  </svg>
+                  <span>Live Demo</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: AI Fashion Marketplace -->
+          <article class="project-card glass-card reveal reveal-delay-1" data-project-id="fashion">
+            <div class="project-media" data-gallery="fashion">
+              <img
+                src="assets/images/fashion-home.png"
+                alt="AI Fashion Marketplace (Maison Véra) landing page"
+                class="project-screenshot is-active"
+                data-slide="0"
+                loading="lazy"
+              />
+              <img
+                src="assets/images/fashion-login.png"
+                alt="AI Fashion Marketplace customer and seller sign in page"
+                class="project-screenshot"
+                data-slide="1"
+                loading="lazy"
+              />
+              <div class="screenshot-switcher" role="tablist" aria-label="AI Fashion Marketplace screenshots">
+                <button type="button" class="switcher-btn is-active" role="tab" aria-selected="true" data-slide-target="0">
+                  Home
+                </button>
+                <button type="button" class="switcher-btn" role="tab" aria-selected="false" data-slide-target="1">
+                  Sign In
+                </button>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-title-row">
+                <h3 class="project-title">AI Fashion Marketplace</h3>
+                <span class="project-index" aria-hidden="true">02</span>
+              </div>
+              <p class="project-description">
+                An AI-powered personalized fashion shopping platform that helps customers discover clothing based on their preferences and personal characteristics. Includes customer authentication and seller-oriented functionality.
+              </p>
+              <ul class="tech-list" aria-label="Technologies used in AI Fashion Marketplace" role="list">
+                <li class="tech-badge">HTML</li>
+                <li class="tech-badge">CSS</li>
+                <li class="tech-badge">JavaScript</li>
+                <li class="tech-badge">Node.js</li>
+                <li class="tech-badge">Express.js</li>
+                <li class="tech-badge">MongoDB</li>
+              </ul>
+              <div class="project-links">
+                <a href="#projects" class="btn btn-sm btn-secondary project-btn" data-project-link="fashion.github">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                  </svg>
+                  <span>GitHub</span>
+                </a>
+                <a href="#projects" class="btn btn-sm btn-outline project-btn" data-project-link="fashion.demo">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                    <polyline points="15 3 21 3 21 9" />
+                    <line x1="10" y1="14" x2="21" y2="3" />
+                  </svg>
+                  <span>Live Demo</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="section-footnote reveal">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="10" />
+            <line x1="12" y1="16" x2="12" y2="12" />
+            <line x1="12" y1="8" x2="12.01" y2="8" />
+          </svg>
+          <span>Project repository and demo buttons use placeholders. Add your live URLs inside <code>PORTFOLIO_CONFIG.projects</code> in <code>js/script.js</code> to activate them.</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         F. EXPERIENCE & INTERNSHIPS
+         ========================================================= -->
+    <section class="section" id="experience" aria-labelledby="experience-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">04 / Experience</span>
+          <h2 id="experience-heading" class="section-title">Experience &amp; <span class="gradient-text">Internships</span></h2>
+          <p class="section-subtitle">Internship roles in Python development and artificial intelligence / machine learning.</p>
+        </div>
+
+        <div class="timeline" role="list">
+          <!-- Timeline Item 1 -->
+          <article class="timeline-item reveal" role="listitem">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-role">Junior Python Developer Internship</h3>
+                  <p class="timeline-company">Cognition Technology</p>
+                </div>
+                <span class="timeline-date placeholder-chip">Add Duration</span>
+              </div>
+              <p class="timeline-description editable-placeholder">
+                [Editable description: Add your internship dates, tasks, tools used, and key learnings from Cognition Technology.]
+              </p>
+            </div>
+          </article>
+
+          <!-- Timeline Item 2 -->
+          <article class="timeline-item reveal reveal-delay-1" role="listitem">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-role">AI/ML Internship</h3>
+                  <p class="timeline-company">InAmigos Foundation</p>
+                </div>
+                <span class="timeline-date placeholder-chip">Add Duration</span>
+              </div>
+              <p class="timeline-description editable-placeholder">
+                [Editable description: Add your internship dates, responsibilities, datasets or models explored, and takeaways from InAmigos Foundation.]
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         G. CERTIFICATIONS
+         ========================================================= -->
+    <section class="section" id="certifications" aria-labelledby="certifications-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">05 / Credentials</span>
+          <h2 id="certifications-heading" class="section-title"><span class="gradient-text">Certifications</span></h2>
+          <p class="section-subtitle">Verified coursework and continuous learning milestones.</p>
+        </div>
+
+        <div class="cert-grid">
+          <article class="cert-card glass-card reveal">
+            <div class="cert-icon-wrap" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24">
+                <circle cx="12" cy="8" r="6" />
+                <path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11" />
+              </svg>
+            </div>
+            <div class="cert-content">
+              <span class="cert-issuer">Infosys Springboard</span>
+              <h3 class="cert-title">Python Hacking Course (Intermediate Level)</h3>
+              <p class="cert-meta editable-placeholder">Optional: Add completion date or credential ID here.</p>
+            </div>
+            <div class="cert-action">
+              <a
+                href="#certifications"
+                class="btn btn-sm btn-outline"
+                data-cert-link="infosysPythonHacking"
+              >
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                  <polyline points="15 3 21 3 21 9" />
+                  <line x1="10" y1="14" x2="21" y2="3" />
+                </svg>
+                <span>Certificate Link</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         H. RESUME SECTION
+         ========================================================= -->
+    <section class="section" id="resume" aria-labelledby="resume-heading">
+      <div class="container">
+        <div class="resume-banner glass-card reveal">
+          <div class="resume-content">
+            <span class="section-eyebrow">06 / Curriculum Vitae</span>
+            <h2 id="resume-heading" class="resume-title">Download My <span class="gradient-text">Resume</span></h2>
+            <p class="resume-text">
+              View a concise overview of my education, technical skills, projects, internships, and certification.
+            </p>
+            <p class="resume-status" id="resume-status" aria-live="polite">
+              Expected file path: <code>assets/Sakshi_Chaudhari_Resume.pdf</code>
+            </p>
+          </div>
+          <div class="resume-action-box">
+            <a
+              href="#resume"
+              class="btn btn-primary"
+              id="resume-download-btn"
+              data-resume-action
+            >
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              <span>Download Resume (PDF)</span>
+            </a>
+            <span class="resume-helper" id="resume-helper">Checking file availability...</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         I. CONTACT SECTION
+         ========================================================= -->
+    <section class="section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">07 / Get In Touch</span>
+          <h2 id="contact-heading" class="section-title">Contact <span class="gradient-text">Me</span></h2>
+          <p class="section-subtitle">
+            Interested in collaborating, discussing software or AI/ML internships, or connecting? Feel free to reach out.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Info Column -->
+          <div class="contact-info reveal">
+            <div class="contact-card glass-card">
+              <div class="contact-card-icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                  <polyline points="22,6 12,13 2,6" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="contact-card-label">Email</h3>
+                <a href="mailto:sakshichaudhari0109@gmail.com" class="contact-card-value" data-social="email">
+                  sakshichaudhari0109@gmail.com
+                </a>
+              </div>
+            </div>
+
+            <div class="contact-card glass-card">
+              <div class="contact-card-icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                  <rect x="2" y="9" width="4" height="12" />
+                  <circle cx="4" cy="4" r="2" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="contact-card-label">LinkedIn</h3>
+                <a
+                  href="https://www.linkedin.com/in/sakshi-chaudhari-80a13636a/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="contact-card-value"
+                  data-social="linkedin"
+                >
+                  linkedin.com/in/sakshi-chaudhari-80a13636a
+                </a>
+              </div>
+            </div>
+
+            <div class="contact-card glass-card">
+              <div class="contact-card-icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24">
+                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="contact-card-label">GitHub</h3>
+                <a
+                  href="https://github.com/sakshi28-git"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="contact-card-value"
+                  data-social="github"
+                >
+                  github.com/sakshi28-git
+                </a>
+              </div>
+            </div>
+
+            <div class="contact-card glass-card">
+              <div class="contact-card-icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="contact-card-label">Location</h3>
+                <p class="contact-card-value contact-card-value--static">Pune, Maharashtra, India</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form Column -->
+          <div class="contact-form-wrap glass-card reveal reveal-delay-1">
+            <!-- Clear disclosure about backend integration -->
+            <div class="form-notice" role="note">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" />
+                <line x1="12" y1="16" x2="12" y2="12" />
+                <line x1="12" y1="8" x2="12.01" y2="8" />
+              </svg>
+              <span>
+                <strong>Demo Form:</strong> Client-side validation is active. Connect a backend API or email service (such as Formspree, EmailJS, or Node.js) to actually send messages.
+              </span>
+            </div>
+
+            <form id="contact-form" class="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contact-name">Full Name <span class="required" aria-hidden="true">*</span></label>
+                  <input
+                    type="text"
+                    id="contact-name"
+                    name="name"
+                    placeholder="Enter your name"
+                    autocomplete="name"
+                    required
+                    aria-describedby="error-name"
+                  />
+                  <span class="field-error" id="error-name" role="alert"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="contact-email">Email Address <span class="required" aria-hidden="true">*</span></label>
+                  <input
+                    type="email"
+                    id="contact-email"
+                    name="email"
+                    placeholder="you@example.com"
+                    autocomplete="email"
+                    required
+                    aria-describedby="error-email"
+                  />
+                  <span class="field-error" id="error-email" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-subject">Subject <span class="required" aria-hidden="true">*</span></label>
+                <input
+                  type="text"
+                  id="contact-subject"
+                  name="subject"
+                  placeholder="Internship opportunity / Project inquiry"
+                  required
+                  aria-describedby="error-subject"
+                />
+                <span class="field-error" id="error-subject" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message">Message <span class="required" aria-hidden="true">*</span></label>
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  rows="5"
+                  placeholder="Write your message here..."
+                  required
+                  aria-describedby="error-message"
+                ></textarea>
+                <span class="field-error" id="error-message" role="alert"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full">
+                <span>Validate Message</span>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <line x1="22" y1="2" x2="11" y2="13" />
+                  <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                </svg>
+              </button>
+
+              <!-- Form Status Output -->
+              <div id="form-feedback" class="form-feedback" role="status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       J. FOOTER
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#home" class="brand-logo">
+          <span class="brand-mark" aria-hidden="true">SC</span>
+          <span class="brand-name">Sakshi Chaudhari<span class="gradient-text">.</span></span>
+        </a>
+        <p class="footer-tagline">Computer Engineering Student | Aspiring AI/ML Engineer | Python Developer</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer quick links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="footer-socials" aria-label="Footer social links">
+        <a
+          href="https://github.com/sakshi28-git"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-icon-link"
+          data-social="github"
+          aria-label="GitHub profile of Sakshi Chaudhari"
+          title="GitHub"
+        >
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+          </svg>
+        </a>
+        <a
+          href="https://www.linkedin.com/in/sakshi-chaudhari-80a13636a/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-icon-link"
+          data-social="linkedin"
+          aria-label="LinkedIn profile of Sakshi Chaudhari"
+          title="LinkedIn"
+        >
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+            <rect x="2" y="9" width="4" height="12" />
+            <circle cx="4" cy="4" r="2" />
+          </svg>
+        </a>
+        <a
+          href="mailto:sakshichaudhari0109@gmail.com"
+          class="social-icon-link"
+          data-social="email"
+          aria-label="Email Sakshi Chaudhari"
+          title="Email"
+        >
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+            <polyline points="22,6 12,13 2,6" />
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="current-year"></span> Sakshi Chaudhari. All rights reserved.</p>
+      <p class="footer-built">Built with HTML5, CSS3 &amp; Vanilla JavaScript.</p>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15" />
+    </svg>
+  </button>
+
+  <!-- Accessible Toast Notification for Placeholder Links / Actions -->
+  <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- JavaScript -->
+  <script src="js/script.js"></script>
+</body>
+</html>
